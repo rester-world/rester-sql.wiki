@@ -1,9 +1,9 @@
 - 기본 기능
-    - [기본 구조](https://github.com/rester-world/rester-sql/wiki/_Structure)
-    - [모듈]()
-    - [프로시저]()
+    - [기본 구조](https://github.com/rester-world/rester-sql/wiki/Structure)
+    - [모듈](https://github.com/rester-world/rester-sql/wiki/Module)
+    - [프로시저](https://github.com/rester-world/rester-sql/wiki/Procedure)
 - 심화 기능
-    - [로그인 & 인증]()
+    - [인증](https://github.com/rester-world/rester-sql/wiki/Auth)
     - [프로시저 간 호출]()
     - [동적 데이터베이스 기능]()
     - [Verify 사용자 정의]()
