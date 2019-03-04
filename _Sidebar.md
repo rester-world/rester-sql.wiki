@@ -1,5 +1,5 @@
 - 기본 기능
-    - [기본 구조](https://github.com/rester-world/rester-sql/wiki/%EA%B8%B0%EB%B3%B8-%EA%B5%AC%EC%A1%B0)
+    - [기본 구조](https://github.com/rester-world/rester-sql/wiki/_Structure)
     - [모듈]()
     - [프로시저]()
 - 심화 기능
