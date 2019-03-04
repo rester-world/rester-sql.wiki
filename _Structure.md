@@ -1,11 +1,41 @@
 ## 개요
 
-rester-sql의 기본 설정은 /cfg/rester.ini에서 정의한다.
+rester-sql에서 사용되는 메서드는 POST이고, 이외의 메서드는 지원하지 않는다.
 
-아래에서 rester.ini에 대한 설명을 한다.
+그리고 기본적으로 응답 메시지는 JSON 형식을 사용한다.
 
-## SQL 프로시저 추가하기
-rester.ini 내용:
+rester-sql의 url 구조:
+```
+http(s)://host:port/v1/module/procedure
+```
+
+## 구성
+rester-sql은 모듈과 프로시저로 구성된다.
+
+ - 기본 설정 파일: rester 동작이 필요한 기본적인 설정 정보
+ - 모듈 : 프로시저의 묶음
+ - 프로시저: SQL 처리를 위한 로직
+   - PHP 형식의 프로시저 : 복잡한 SQL 처리를 위한 PHP 구문으로 구성된 로직
+   - SQL 형식의 프로시저 : 하나의 트랜잭션으로 묶은 SQL 구문으로 구성된 로직
+
+rester-sql의 폴더 구조:
+```
+┬ cfg ─ rester.ini
+│
+└ src ─ modules ┬ first module ┬ first procedure
+                │              ├ second procedure
+                │              ├    ...
+                │
+                ├ second module ┬ procedure
+                │               ├   ...
+                └       ...
+ ```
+
+## 기본 설정 파일 설명
+
+기본 설정은 /cfg/rester.ini에 정의한다.
+
+rester.ini 설명:
 ```
 ; rester 기본설정
 [default]

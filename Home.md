@@ -1,4 +1,4 @@
-## 개요
+## **개요
 RESTful를 기반으로 데이터베이스를 사용하는 프레임워크이다.
 
 이외에 Redis를 사용한 Cache 기능과 인증 기능, 다중 데이터베이스 접근 기능 등을 제공한다.
@@ -27,7 +27,7 @@ VOLUME ["/var/www/html/modules"]
 ### 버전
 |  Nginx Version | PHP Version | Alpine Version |
 |------|--------|--------|
-| 1.14.0 | 7.2.4 | 3.7 |
+| 1.14.0 | 7.2.4 | 3.7 |**
 
 ### 링크
 - [Rester-sql Dockerhub 바로가기](https://hub.docker.com/r/rester/rester-sql)

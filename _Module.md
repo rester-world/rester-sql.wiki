@@ -1,10 +1,26 @@
 ## 개요
 
-rester-sql은 모듈 별로 config 파일을 지정한다.
+rester-sql의 모듈은 유사한 기능을 독립적으로 구성하고, 재사용을 쉽게하기 위한 단위로써, 기능 동적을 수행하는 프로시저의 집합이다.
 
-아래에서 config 파일에 대해 설명한다.
+## 구성
 
-## config.ini
+모듈은 설정 파일과 프로시저 파일들로 구성된다.
+
+```
+modules ┬ first module ┬ config.ini
+        │              ├ first procedure
+        │              ├    ...
+        │
+        ├ second module ┬ config.ini
+        │               ├ procedure
+        │               ├   ... 
+        └       ...
+ ```
+
+## 모듈 설정 파일
+
+모듈 설정은 각각의 모듈에 config.ini에 정의한다. 
+
 config.ini 설명:
 ```
 ; 기본설정
@@ -40,7 +56,7 @@ select = 30
 | internal | 인스턴스(하나의 rester-sql 군) 내에서 접근 허용 |
 | private | 모듈 내에서 접근 허용 |
 
-## config 설정 예제
+## 간략한 예제
 
 common 설정 예제:
 ```
@@ -61,7 +77,3 @@ cache 설정 예제
 select = 30
 ```
 > select 프로시저에 cache 30초를 설정
-
-
-### 결과 확인
-[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/b48da2f9eeab03ae91de)
