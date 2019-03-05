@@ -4,7 +4,7 @@
     - [프로시저](https://github.com/rester-world/rester-sql/wiki/Procedure)
 - 심화 기능
     - [인증](https://github.com/rester-world/rester-sql/wiki/Auth)
-    - [프로시저 간 호출]()
+    - [프로시저 호출](https://github.com/rester-world/rester-sql/wiki/Request)
     - [동적 데이터베이스 기능]()
     - [Verify 사용자 정의]()
 - 따라하기

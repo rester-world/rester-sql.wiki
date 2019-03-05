@@ -54,7 +54,7 @@ Token은 세션을 의미하므로 일정 기간이 지나면 만료되어 삭�
 
 삭제된 Token으로 제한된 프로시저를 호출하게되면 접근을 제한한다.
 
-Token의 만료 기간 설정은 [기본 설정 파일]()에서 정의한다.
+Token의 만료 기간 설정은 [기본 설정 파일](https://github.com/rester-world/rester-sql/wiki/Structure)에서 정의한다.
 
 아래는 Token 만료 기간을 하루로 설정한 예제이다. 입력 값은 초 단위로 입력한다.
 
@@ -68,7 +68,7 @@ timeout = 86400
 
 ## 접근 제한 프로시저
 
-접근 제한 프로시저는 [모듈 설정 파일]()에서 정의한다.
+접근 제한 프로시저는 [모듈 설정 파일](https://github.com/rester-world/rester-sql/wiki/Module)에서 정의한다.
 
 아래는 auth 프로시저를 접근 제한 프로시저로 정의한 예제이다.
 
