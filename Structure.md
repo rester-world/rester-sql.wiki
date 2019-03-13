@@ -124,14 +124,6 @@ debug_mode 비 활성화 :
 
 dynamic 데이터베이스 설정 예제 :
 ```
-[database]
-default[type] = mysql
-default[host] = db.rester.kr
-default[port] = 3306
-default[user] = rester-sql
-default[password] = rester-sql
-default[database] = rester-sql
-
 db2[type] = dynamic
 db2[module] = dynamic_db_example
 db2[proc] = info
